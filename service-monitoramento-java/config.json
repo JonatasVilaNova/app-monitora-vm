@@ -1,0 +1,9 @@
+{
+    "maquina": "robo-pa-18",
+    "qt_minutos_sem_log": 20,
+    "bot_monitoramento": "bot_monitoramento_exemplo",
+    "url_monitoramento": "http://wsrpadoc.smagalhaes.com.br:8000/appwms/executa/monitoraVms",
+    "url_envio_logs": "https://xxxxxx",
+    "caminho_bat_fluxo": "C:\\caminho\\reiniciar_fluxo.bat"
+}
+

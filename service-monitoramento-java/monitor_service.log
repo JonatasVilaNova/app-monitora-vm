@@ -1,0 +1,35 @@
+2025-10-21 10:25:18 - Enviando status para https://xxxxxx
+2025-10-21 10:25:18 - MonitorService iniciado (execução a cada 1 minuto)
+2025-10-21 10:25:22 - Erro na tarefa de monitoramento: null
+2025-10-21 10:26:18 - Enviando status para https://xxxxxx
+2025-10-21 10:26:22 - Erro na tarefa de monitoramento: null
+2025-10-21 10:40:33 - Enviando status para http://wsrpadoc.smagalhaes.com.br:8000/appwms/executa/monitoraVms
+2025-10-21 10:40:33 - MonitorService iniciado (execução a cada 1 minuto)
+2025-10-21 10:40:33 - Resposta: {
+        "IN_FATAL_ERROR": false,
+        "IN_REINICIAR_FLUXO": false,
+        "IN_REINICIAR_VM": false
+    }
+2025-10-21 10:41:33 - Enviando status para http://wsrpadoc.smagalhaes.com.br:8000/appwms/executa/monitoraVms
+2025-10-21 10:41:33 - Resposta: {
+        "IN_FATAL_ERROR": false,
+        "IN_REINICIAR_FLUXO": false,
+        "IN_REINICIAR_VM": false
+    }
+2025-10-21 10:42:33 - Enviando status para http://wsrpadoc.smagalhaes.com.br:8000/appwms/executa/monitoraVms
+2025-10-21 10:42:33 - Resposta: {
+        "IN_FATAL_ERROR": false,
+        "IN_REINICIAR_FLUXO": true,
+        "IN_REINICIAR_VM": false
+    }
+2025-10-21 10:42:33 - IN_REINICIAR_FLUXO = true -> Fechando processos e executando .bat
+2025-10-21 10:42:33 - Erro na tarefa de monitoramento: null
+2025-10-21 10:44:28 - Enviando status para http://wsrpadoc.smagalhaes.com.br:8000/appwms/executa/monitoraVms
+2025-10-21 10:44:28 - MonitorService iniciado (execução a cada 1 minuto)
+2025-10-21 10:44:29 - Resposta: {
+        "IN_FATAL_ERROR": false,
+        "IN_REINICIAR_FLUXO": true,
+        "IN_REINICIAR_VM": false
+    }
+2025-10-21 10:44:55 - IN_REINICIAR_FLUXO = true -> Fechando processos e executando .bat
+2025-10-21 10:45:00 - Erro na tarefa de monitoramento: null
